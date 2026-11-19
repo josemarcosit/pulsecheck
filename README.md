@@ -14,9 +14,7 @@ Start-Process .\dashboard\index.html
 ```
 
 # Dashboard
-![Schema](images/dashboard.png)
-
-![Schema](images/dashboard-results.png)
+![Schema](images/monitoring.png)
 
 ## Example: targets.txt
 ```prompt
@@ -32,41 +30,28 @@ https://geekprank.com
 
 ## Example output
 ```prompt
-Starting HTTP smoke tests...
-[SUCCESS] HTTP 200 | 809.8 ms | https://telehack.com                                                                    
-[SUCCESS] HTTP 200 | 841.86 ms | https://www.windows93.net
-[SUCCESS] HTTP 200 | 1240.64 ms | https://dos.zone
-[SUCCESS] HTTP 200 | 760.86 ms | https://geekprank.com
-[SUCCESS] HTTP 200 | 1670.58 ms | https://www.asciimation.co.nz
-[FAILED] HTTP 403 | 39.41 ms | https://t.ly
-[FAILED] HTTP 403 | 56.26 ms | https://is.gd
-[INFO] CSV reports generated.
-[INFO] Dashboard data prepared.
-[INFO] HTML dashboard generated.
-
 ==========================================
-       POWERSHELL HTTP MONITORING
-             VERSION 5.0
+       INFRASTRUCTURE MONITORING
+                VERSION 6.0
 ==========================================
 
-MONITORING SUMMARY
-Total Targets:       7
-Successful:          5
-Failed:              2
-Slow Endpoints:      0
-
-PERFORMANCE METRICS
-Success Rate:        71.43%
-Average Latency:     774.2 ms
-Historical Runs:     6
-Execution Time:      3.35 seconds
-
-GENERATED REPORTS
-CSV Report:          .\reports\latest-results.csv
-History:             .\reports\history.json
-Dashboard:           .\dashboard\index.html
+[INFO] Dashboard generated: .\dashboard\index.html                                                 
 
 ==========================================
+              MONITORING SUMMARY
+==========================================
+Execution ID:       edf99f1c-b5be-4c69-a2c2-044c1d90332f
+Total Endpoints:    7
+Successful:         5
+Failed:             2
+Success Rate:       71.43%
+Slow Endpoints:     0
+SSL Issues:         1
+Execution Time:     7.67 seconds
 
-[WARNING] Some endpoints failed.
+Database:           .\database\monitoring.db
+HTTP Report:        .\reports\latest-results.csv
+SSL Report:         .\reports\ssl-results.csv
+JSON Report:        .\reports\latest-results.json
+==========================================
 ```

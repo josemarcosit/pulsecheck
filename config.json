@@ -1,0 +1,27 @@
+
+{
+    "Monitoring": {
+        "RequestTimeout": 5,
+        "MaxRetries": 2,
+        "MaxConcurrency": 5,
+        "LatencyThreshold": 2000,
+        "SslWarningDays": 30,
+        "SslCriticalDays": 7
+    },
+    "Database": {
+        "Path": "./database/monitoring.db"
+    },
+    "Reports": {
+        "Directory": "./reports",
+        "CsvEnabled": true,
+        "JsonEnabled": true
+    },
+    "Notifications": {
+        "Enabled": false,
+        "SmtpServer": "smtp.example.com",
+        "SmtpPort": 587,
+        "UseSsl": true,
+        "From": "monitoring@example.com",
+        "To": "admin@example.com"
+    }
+}
