@@ -1,5 +1,5 @@
-# smoketesting
-A PowerShell Script for Smoke Testing
+# pulsecheck
+PulseCheck — HTTP Monitoring & Smoke Testing
 
 ## How to execute
 ```prompt
@@ -7,7 +7,7 @@ A PowerShell Script for Smoke Testing
 $PSVersionTable.PSVersion
 
 # Execute monitoring
-pwsh -File .\PowerShellSmoke.ps1
+pwsh -File .\Pulsecheck.ps1
 
 # Open dashboard
 Start-Process .\dashboard\index.html
